@@ -7,12 +7,13 @@
   "q": "The SI unit of electric flux is:",
   "options": [
    "N/C",
-   "N·m²/C",
-   "C/m²",
+   "N\u00b7m\u00b2/C",
+   "C/m\u00b2",
    "V/m"
   ],
   "answerIndex": 1,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
  },
  {
   "id": "042-0002",
@@ -22,27 +23,29 @@
   "q": "Drift velocity is of the order of:",
   "options": [
    "1 m/s",
-   "10⁻⁴ m/s",
-   "10⁴ m/s",
-   "10⁻² m/s"
+   "10\u207b\u2074 m/s",
+   "10\u2074 m/s",
+   "10\u207b\u00b2 m/s"
   ],
   "answerIndex": 1,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
  },
  {
   "id": "043-0003",
   "subject": "043",
   "chapter": "Electrochemistry",
   "year": 2023,
-  "q": "Molar conductivity Λm equals:",
+  "q": "Molar conductivity \u039bm equals:",
   "options": [
-   "κ×C",
-   "κ×1000/C",
-   "κ/C",
-   "1000/κC"
+   "\u03ba\u00d7C",
+   "\u03ba\u00d71000/C",
+   "\u03ba/C",
+   "1000/\u03baC"
   ],
   "answerIndex": 1,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
  },
  {
   "id": "043-0004",
@@ -57,14 +60,15 @@
    "Freezing point depression"
   ],
   "answerIndex": 2,
-  "tag": "MCQ"
+  "tag": "MCQ",
+  "stream": "PCB"
  },
  {
   "id": "041-0005",
   "subject": "041",
   "chapter": "Determinants",
   "year": 2023,
-  "q": "If |A|=4 for a 3×3 matrix, |2A| =",
+  "q": "If |A|=4 for a 3\u00d73 matrix, |2A| =",
   "options": [
    "8",
    "16",
@@ -72,7 +76,8 @@
    "64"
   ],
   "answerIndex": 2,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
  },
  {
   "id": "041-0006",
@@ -83,11 +88,12 @@
   "options": [
    "np",
    "npq",
-   "√(npq)",
+   "\u221a(npq)",
    "p/q"
   ],
   "answerIndex": 0,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
  },
  {
   "id": "042-0007",
@@ -102,7 +108,8 @@
    "+0.25 D"
   ],
   "answerIndex": 1,
-  "tag": "MCQ"
+  "tag": "MCQ",
+  "stream": "PCB"
  },
  {
   "id": "043-0008",
@@ -114,9 +121,234 @@
    "0.693/k",
    "k/0.693",
    "1/k",
-   "[R]₀/2k"
+   "[R]\u2080/2k"
   ],
   "answerIndex": 0,
-  "tag": "PYQ"
+  "tag": "PYQ",
+  "stream": "PCB"
+ },
+ {
+  "id": "042-0009",
+  "subject": "042",
+  "chapter": "Electric Charges & Fields",
+  "year": 2021,
+  "q": "Coulomb's law force varies with distance r as:",
+  "options": [
+   "1/r",
+   "1/r\u00b2",
+   "1/r\u00b3",
+   "r\u00b2"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "PCM"
+ },
+ {
+  "id": "042-0010",
+  "subject": "042",
+  "chapter": "Current Electricity",
+  "year": 2023,
+  "q": "Kirchhoff's junction rule is based on conservation of:",
+  "options": [
+   "Energy",
+   "Charge",
+   "Momentum",
+   "Mass"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "PCM"
+ },
+ {
+  "id": "043-0011",
+  "subject": "043",
+  "chapter": "Solutions",
+  "year": 2022,
+  "q": "Raoult's law applies to:",
+  "options": [
+   "Non-ideal solutions",
+   "Ideal solutions",
+   "Colloids",
+   "Suspensions"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "PCM"
+ },
+ {
+  "id": "041-0012",
+  "subject": "041",
+  "chapter": "Integrals",
+  "year": 2023,
+  "q": "\u222bdx/x equals:",
+  "options": [
+   "x\u00b2/2+C",
+   "ln|x|+C",
+   "1/x\u00b2+C",
+   "e\u02e3+C"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "PCM"
+ },
+ {
+  "id": "041-0013",
+  "subject": "041",
+  "chapter": "Matrices",
+  "year": 2021,
+  "q": "A square matrix A is symmetric if:",
+  "options": [
+   "A=A\u1d40",
+   "A=\u2212A\u1d40",
+   "A\u00b2=I",
+   "det A=0"
+  ],
+  "answerIndex": 0,
+  "tag": "PYQ",
+  "stream": "PCM"
+ },
+ {
+  "id": "JEE-PHY-0001",
+  "subject": "JEE-PHY",
+  "chapter": "Rotational Motion",
+  "year": 2023,
+  "q": "Moment of inertia of a solid sphere about its diameter:",
+  "options": [
+   "(2/5)MR\u00b2",
+   "(2/3)MR\u00b2",
+   "MR\u00b2",
+   "(1/2)MR\u00b2"
+  ],
+  "answerIndex": 0,
+  "tag": "PYQ",
+  "stream": "JEE"
+ },
+ {
+  "id": "JEE-MAT-0002",
+  "subject": "JEE-MAT",
+  "chapter": "Definite Integrals",
+  "year": 2022,
+  "q": "\u222b\u2080^\u03c0 sin x dx =",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "\u03c0"
+  ],
+  "answerIndex": 2,
+  "tag": "PYQ",
+  "stream": "JEE"
+ },
+ {
+  "id": "JEE-CHE-0003",
+  "subject": "JEE-CHE",
+  "chapter": "Chemical Kinetics",
+  "year": 2023,
+  "q": "Units of rate constant for a first-order reaction:",
+  "options": [
+   "mol L\u207b\u00b9s\u207b\u00b9",
+   "s\u207b\u00b9",
+   "L mol\u207b\u00b9s\u207b\u00b9",
+   "mol\u00b2L\u207b\u00b2s\u207b\u00b9"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "JEE"
+ },
+ {
+  "id": "JEE-PHY-0004",
+  "subject": "JEE-PHY",
+  "chapter": "Modern Physics",
+  "year": 2021,
+  "q": "Photoelectric effect establishes the:",
+  "options": [
+   "Wave nature of light",
+   "Particle nature of light",
+   "Dual nature of matter",
+   "Quantisation of charge only"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "JEE"
+ },
+ {
+  "id": "NEET-BIO-0001",
+  "subject": "NEET-BIO",
+  "chapter": "Cell: The Unit of Life",
+  "year": 2023,
+  "q": "Powerhouse of the cell is:",
+  "options": [
+   "Ribosome",
+   "Mitochondria",
+   "Golgi body",
+   "Lysosome"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "NEET"
+ },
+ {
+  "id": "NEET-BIO-0002",
+  "subject": "NEET-BIO",
+  "chapter": "Photosynthesis",
+  "year": 2022,
+  "q": "Site of light reaction in chloroplast:",
+  "options": [
+   "Stroma",
+   "Thylakoid membrane",
+   "Outer membrane",
+   "Intermembrane space"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "NEET"
+ },
+ {
+  "id": "NEET-BIO-0003",
+  "subject": "NEET-BIO",
+  "chapter": "Principles of Inheritance",
+  "year": 2023,
+  "q": "Mendel's law of segregation deals with:",
+  "options": [
+   "Two genes",
+   "Alleles of one gene",
+   "Linked genes",
+   "Polygenes"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "NEET"
+ },
+ {
+  "id": "NEET-CHE-0004",
+  "subject": "NEET-CHE",
+  "chapter": "Solutions",
+  "year": 2021,
+  "q": "Colligative properties depend on:",
+  "options": [
+   "Nature of solute",
+   "Number of solute particles",
+   "Colour",
+   "Density"
+  ],
+  "answerIndex": 1,
+  "tag": "PYQ",
+  "stream": "NEET"
+ },
+ {
+  "id": "NEET-PHY-0005",
+  "subject": "NEET-PHY",
+  "chapter": "Current Electricity",
+  "year": 2022,
+  "q": "Equivalent resistance of two 4\u03a9 resistors in parallel:",
+  "options": [
+   "8\u03a9",
+   "4\u03a9",
+   "2\u03a9",
+   "1\u03a9"
+  ],
+  "answerIndex": 2,
+  "tag": "PYQ",
+  "stream": "NEET"
  }
 ]
